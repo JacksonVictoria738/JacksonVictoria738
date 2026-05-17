@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**JacksonVictoria738/JacksonVictoria738** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **JacksonVictoria738**, a freelance developer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌟 Open source enthusiast
+- ⚡ Fun fact: I write code while drinking coffee
+- 👯 Looking to collaborate on open source
+- 🚀 Performance matters
+
+## Tech
+
+`Swift` `Dart` `Django` `Zig` `Gin` `Neovim`
+
+---
+
+_Stack overflow contributor._
